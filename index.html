@@ -152,13 +152,13 @@
         .center .sub { margin: 0 auto; }
 
         .about { display: grid; gap: 28px; }
-        .portrait { position: relative; max-width: 560px; }
+        .portrait { position: relative; max-width: 720px; }
         .portrait img {
+            display: block;
             width: 100%;
             height: auto;
-            object-fit: cover;
+            object-fit: contain;
             border-radius: 28px;
-            aspect-ratio: 4 / 5;
         }
         .about-copy p { color: var(--dim); margin-bottom: 14px; }
 
@@ -264,7 +264,7 @@
         @media (min-width: 900px) {
             .nav-links, .nav-cta { display: flex; }
             .menu-btn, .dock, .drawer { display: none !important; }
-            .about { grid-template-columns: .85fr 1.15fr; gap: 64px; align-items: center; }
+            .about { grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; }
             .projects { grid-template-columns: repeat(3, 1fr); gap: 22px; }
             .portrait { max-width: none; }
             footer { padding-bottom: 48px; }
@@ -321,7 +321,7 @@
         <section id="sobre">
             <div class="wrap about">
                 <div class="portrait">
-                    <img src="png/designerandrecmg-sobre.webp" alt="Retrato de @designerandrecmg">
+                    <img src="png/designerandrecmg-sobre.png" alt="Retrato de @designerandrecmg">
                 </div>
                 <div class="about-copy">
                     <p class="kicker">Sobre</p>
